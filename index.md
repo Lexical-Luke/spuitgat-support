@@ -2,7 +2,7 @@
 
 ### English
 # Privacy Policy
-Last updated: July 12, 2022
+Last updated: December 22, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -42,6 +42,8 @@ For the purposes of this Privacy Policy:
 ### Personal Data
 While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:
 
+- Your approximate location, as described under Location Data below.
+
 ## Usage Data
 - Usage Data
 Usage Data is collected automatically when using the Service.
@@ -51,6 +53,21 @@ Usage Data may include information such as Your Device's Internet Protocol addre
 When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data.
 
 We may also collect information that Your browser sends whenever You visit our Service or when You access the Service by or through a mobile device.
+
+## Location Data
+Spuitgat asks for Your location only when You use a feature that needs it: sunrise and sunset, or finding the tides near You. You can refuse, and still use the tide clock by setting a tide by hand.
+
+- On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. It is stored on Your device, and may be included in Your own device backups. We have no server and never receive it.
+
+- Offline mode, which is the default: everything is worked out on Your device. The app does not send Your location anywhere.
+
+- Online mode, only if You turn it on: the app sends the rounded location to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on or update Your location, and again when You open the app and the saved forecast is more than about 12 hours old. No name, account or device identifier is added to the request. As with any internet request, Open-Meteo also receives Your IP address.
+
+- How long Open-Meteo keeps it: Open-Meteo says its server logs may contain coordinates, are not shared with third parties, and are deleted after 90 days. See the [Open-Meteo privacy notice](https://open-meteo.com/en/terms).
+
+- Your choices: switch to Offline mode in the app's settings to stop sending Your location. Turn off location access for Spuitgat in the iOS Settings app to stop the app reading it. Delete the app to remove the location saved on Your device.
+
+We do not use Your location for advertising or tracking, and We do not sell it.
 
 # Use of Your Personal Data
 The Company may use Personal Data for the following purposes:
