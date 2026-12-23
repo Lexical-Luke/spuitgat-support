@@ -2,7 +2,7 @@
 
 ### English
 # Privacy Policy
-Last updated: December 22, 2026
+Last updated: December 23, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -55,13 +55,15 @@ When You access the Service by or through a mobile device, We may collect certai
 We may also collect information that Your browser sends whenever You visit our Service or when You access the Service by or through a mobile device.
 
 ## Location Data
-Spuitgat asks for Your location only when You use a feature that needs it: sunrise and sunset, or finding the tides near You. You can refuse, and still use the tide clock by setting a tide by hand.
+Spuitgat asks for Your location only when You use a feature that needs it: sunrise and sunset, or finding the tides near You. You can refuse, and still use the tide clock by setting a tide by hand or, from version 3.1, by choosing a place Yourself.
 
 - On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. It is stored on Your device, and may be included in Your own device backups. We have no server and never receive it.
 
-- Offline mode, which is the default: everything is worked out on Your device. The app does not send Your location anywhere.
+- Offline mode, which is the default: everything is worked out on Your device. The app does not send Your location anywhere. The one exception is the map for choosing a place, described below.
 
-- Online mode, only if You turn it on: the app sends the rounded location to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on or update Your location, and again when You open the app and the saved forecast is more than about 12 hours old. No name, account or device identifier is added to the request. As with any internet request, Open-Meteo also receives Your IP address.
+- Online mode, only if You turn it on: the app sends the rounded location, or the place You choose, to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on or update Your location or place, and again when You open the app and the saved forecast is more than about 12 hours old. No name, account or device identifier is added to the request. As with any internet request, Open-Meteo also receives Your IP address.
+
+- Choosing a place Yourself, from version 3.1: You can search for a place or tap it on a map instead of giving Your location, which this screen never asks for. The words You type in the search, and the app's language, are sent to Open-Meteo. The map comes from Apple on iPhone and iPad, and from [OpenFreeMap](https://openfreemap.org) on Android. They are asked for the area shown, and receive Your IP address. The map starts at the place already saved in the app, if there is one, and that may be Your rounded location. This screen uses the internet even in Offline mode. The place You choose is rounded and stored on Your device in the same way as Your location.
 
 - How long Open-Meteo keeps it: Open-Meteo says its server logs may contain coordinates, are not shared with third parties, and are deleted after 90 days. See the [Open-Meteo privacy notice](https://open-meteo.com/en/terms).
 
