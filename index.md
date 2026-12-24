@@ -2,7 +2,7 @@
 
 ### English
 # Privacy Policy
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -57,17 +57,21 @@ We may also collect information that Your browser sends whenever You visit our S
 ## Location Data
 Spuitgat asks for Your location only when You use a feature that needs it: sunrise and sunset, or finding the tides near You. You can refuse, and still use the tide clock by setting a tide by hand or, from version 3.1, by choosing a place Yourself.
 
-- On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. It is stored on Your device, and may be included in Your own device backups. We have no server and never receive it.
+- When it is read: before version 3.2, Your location is read when You ask for it. From version 3.2, while My location is the one selected in the app, Your location is also read each time You open the app or come back to it, so that the tides follow You when You travel. It is never read in the background, and while a place You saved is selected it is read only if You ask for it.
+
+- On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. Only the latest one is kept, not a history. It is stored on Your device, and may be included in Your own device backups. We have no server and never receive it.
+
+- Places You save: from version 3.2 You can save several places and name them. The list, the names and the time offset You set for each stay on Your device, and may be included in Your own device backups. If You use the Apple Watch app, the name and the tides of the place in use are passed to Your own watch.
 
 - Offline mode, which is the default: everything is worked out on Your device. The app does not send Your location anywhere. The one exception is the map for choosing a place, described below.
 
-- Online mode, only if You turn it on: the app sends the rounded location, or the place You choose, to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on or update Your location or place, and again when You open the app and the saved forecast is more than about 12 hours old. No name, account or device identifier is added to the request. As with any internet request, Open-Meteo also receives Your IP address.
+- Online mode, only if You turn it on: the app sends the rounded location, or the saved place in use, to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on, when You update Your location or switch to another place, when My location has moved by about two kilometres or more, and again when You open the app and the saved forecast is more than about 12 hours old. Your other saved places are not sent, and no name, account or device identifier is added to the request. As with any internet request, Open-Meteo also receives Your IP address.
 
 - Choosing a place Yourself, from version 3.1: You can search for a place or tap it on a map instead of giving Your location, which this screen never asks for. The words You type in the search, and the app's language, are sent to Open-Meteo. The map comes from Apple on iPhone and iPad, and from [OpenFreeMap](https://openfreemap.org) on Android. They are asked for the area shown, and receive Your IP address. The map starts at the place already saved in the app, if there is one, and that may be Your rounded location. This screen uses the internet even in Offline mode. The place You choose is rounded and stored on Your device in the same way as Your location.
 
 - How long Open-Meteo keeps it: Open-Meteo says its server logs may contain coordinates, are not shared with third parties, and are deleted after 90 days. See the [Open-Meteo privacy notice](https://open-meteo.com/en/terms).
 
-- Your choices: switch to Offline mode in the app's settings to stop sending Your location. Turn off location access for Spuitgat in the iOS Settings app to stop the app reading it. Delete the app to remove the location saved on Your device.
+- Your choices: switch to Offline mode in the app's settings to stop sending Your location. Select a saved place instead of My location, or turn off location access for Spuitgat in Your device's settings, to stop the app reading it. Remove a saved place with Edit, under Locations in the app's settings. Delete the app to remove everything it saved on Your device.
 
 We do not use Your location for advertising or tracking, and We do not sell it.
 
