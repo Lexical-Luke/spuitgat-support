@@ -2,7 +2,7 @@
 
 ### English
 # Privacy Policy
-Last updated: December 25, 2026
+Last updated: December 26, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -72,6 +72,8 @@ Spuitgat asks for Your location only when You use a feature that needs it: sunri
 - Notifications for sports, from version 3.3, only if You turn them on, in Online mode: the app also looks at the forecast from time to time while it is closed, for the places You turned them on for. It sends the rounded place to Open-Meteo, as above. For My location it uses the last location the app saved. Your location is still never read in the background. The notifications are made on Your device, and nothing about them is sent to anyone.
 
 - Which way a beach faces, from version 3.3, in Online mode: to tell whether the wind blows off the land, the app asks Open-Meteo once for the height of the land at points around a place You look at under Sports, or turned notifications on for.
+
+- Water clarity, in versions after 3.3.0, in Online mode, and only when You open the page called Water clarity under Weather: the app asks the [Copernicus Marine Service](https://marine.copernicus.eu), run by Mercator Ocean for the European Union, how clear the sea has been near the place in use. It does not send the rounded location itself. It sends the middle of a square about 4 kilometres wide, the one the place is in, and of squares beside it until it finds the sea. It asks again when You open the page and the saved readings are more than about 6 hours old. No name, account or device identifier is added to any request. As with any internet request, the Copernicus Marine Service also receives Your IP address. It says it keeps IP addresses for no more than one year. See its [privacy policy](https://marine.copernicus.eu/privacy-policy).
 
 - Choosing a place Yourself, from version 3.1: You can search for a place or tap it on a map instead of giving Your location, which this screen never asks for. The words You type in the search, and the app's language, are sent to Open-Meteo. The map comes from Apple on iPhone and iPad, and from [OpenFreeMap](https://openfreemap.org) on Android. They are asked for the area shown, and receive Your IP address. The map starts at the place already saved in the app, if there is one, and that may be Your rounded location. This screen uses the internet even in Offline mode. The place You choose is rounded and stored on Your device in the same way as Your location.
 
