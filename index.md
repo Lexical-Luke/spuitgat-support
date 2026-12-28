@@ -2,7 +2,7 @@
 
 ### English
 # Privacy Policy
-Last updated: December 26, 2026
+Last updated: December 28, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.
 
@@ -59,13 +59,15 @@ Spuitgat asks for Your location only when You use a feature that needs it: sunri
 
 - When it is read: before version 3.2, Your location is read when You ask for it. From version 3.2, while My location is the one selected in the app, Your location is also read each time You open the app or come back to it, so that the tides follow You when You travel. It is never read in the background, and while a place You saved is selected it is read only if You ask for it.
 
-- On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. Only the latest one is kept, not a history. It is stored on Your device, and may be included in Your own device backups. We have no server and never receive it.
+- On Your device: Your location is rounded to about one kilometre before it is saved, and only the rounded location is kept. Only the latest one is kept, not a history. It is stored on Your device, and may be included in Your own device backups. Before version 3.5 We have no server and never receive it. From version 3.5, see Our server below.
 
 - Places You save: from version 3.2 You can save several places and name them. The names and the time offset You set for each stay on Your device. So do the places themselves, except as described under Online mode and Offline mode below. All of it may be included in Your own device backups. If You use the Apple Watch app, the name and the tides of the place in use are passed to Your own watch.
 
 - Offline mode, which is the default: everything is worked out on Your device. The app does not send Your location anywhere, with two exceptions. One is the map for choosing a place, described below. The other, from version 3.3, is a button called Fetch new tides, offered for a place with no tide station within 50 kilometres. Only when You tap it, the app sends the rounded location, or the saved place in use, to Open-Meteo.
 
 - Online mode, only if You turn it on: the app sends the rounded location, or the saved place in use, to [Open-Meteo](https://open-meteo.com), a weather service run by OpenMeteo GmbH, to fetch tides, swell and sea temperature. It does this when You turn Online mode on, when You update Your location or switch to another place, when My location has moved by about two kilometres or more, and again when You open the app and the saved forecast is more than about 12 hours old. Before version 3.3, Your other saved places are not sent. From version 3.3, they are sent as well, as described next. No name, account or device identifier is added to any request. As with any internet request, Open-Meteo also receives Your IP address.
+
+- Our server, from version 3.5: wherever this policy says that the app sends something to Open-Meteo, it goes to Our own server first, which passes it on. This is a place rounded to about one kilometre, or the words You type in a search. The server keeps Open-Meteo's answer, for three hours for a forecast, so that the next phone that asks about the same place gets the same answer. We keep no record of who asked, or for where. No name, account or device identifier is sent. Open-Meteo no longer receives Your IP address. Our server does, and uses it only to count how often one address asks, so that nobody can overload it. That count is gone after a day at the most. The server runs at [Cloudflare](https://www.cloudflare.com/privacypolicy/), which handles Your IP address for Us to deliver the answer. In Online mode the app also asks Our server once a day which of its features are switched on, and says whether it is the iPhone or the Android app. The first time it asks in a month, the server adds one to the number of phones that use the app. That number is all We keep.
 
 - Your other saved places in Online mode, from version 3.3: the app also sends every place You saved that has no tide station within 50 kilometres, so that each has its own tides ready for when there is no signal. Each place is rounded to about one kilometre and sent without the name You gave it. This happens when You open the app or come back to it, and while it stays open, for any place whose saved forecast is more than about 12 hours old. The place in use is kept up to date in the same way. A place You remove is no longer sent.
 
